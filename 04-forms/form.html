@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Application - GET</title>
+</head>
+<body>
+
+    <h1>Add Application</h1>
+
+    <form action="handler.php" method="get">
+
+        <p>
+            <label for="company">Company:</label>
+            <input type="text" id="company" name="company"
+                   placeholder="Company name" required>
+        </p>
+
+        <p>
+            <label for="role">Role:</label>
+            <input type="text" id="role" name="role"
+                   placeholder="Job title" required>
+        </p>
+
+        <p>
+            <label for="status">Status:</label>
+            <select id="status" name="status" required>
+                <option value="">Select a status</option>
+                <option value="applied">Applied</option>
+                <option value="interview">Interview</option>
+                <option value="offer">Offer</option>
+                <option value="rejected">Rejected</option>
+                <option value="ghosted">Ghosted</option>
+            </select>
+        </p>
+
+        <p>
+            <label for="appliedDate">Applied Date:</label>
+            <input type="date" id="appliedDate"
+                   name="appliedDate" required>
+        </p>
+
+        <p>
+            <label for="link">Link:</label>
+            <input type="url" id="link" name="link"
+                   placeholder="https://example.com">
+        </p>
+
+        <button type="submit">Add Application</button>
+
+    </form>
+
+</body>
+</html>
